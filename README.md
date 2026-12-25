@@ -2,7 +2,7 @@
 
 > A custom-designed STM32F405-based PCB for embedded systems, robotics, UAVs, and real-time control applications.
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![License](https://img.shields.io/badge/gpl-v3.svg)
 ![MCU](https://img.shields.io/badge/MCU-STM32F405RG-green)
 ![EDA](https://img.shields.io/badge/Designed%20With-EasyEDA-orange)
 ![Status](https://img.shields.io/badge/status-Development-orange)
